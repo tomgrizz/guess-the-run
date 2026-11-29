@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:14:56Z",
+  "updated": "2026-11-29T03:40:14Z",
   "as_of": "2026-11-28",
   "season_start": "2026-08-01",
   "source": "https://www.riverwatcherdaily.is",
@@ -11,16 +11,16 @@
     "window": "Measured migration in [Ganaraska River, Ontario] from Jan 01, 2026 to Nov 28, 2026",
     "last_day": "2026-11-28",
     "summary": [
-      {"label": "Today", "up": 7, "down": 13, "net": -6},
-      {"label": "Yesterday", "up": 3, "down": 1, "net": 2},
-      {"label": "Last 7 days", "up": 19, "down": 19, "net": 0},
-      {"label": "Last 30 days", "up": 444, "down": 267, "net": 177},
-      {"label": "Fall run, since Aug 1", "up": 21904, "down": 3136, "net": 18768}
+      {"label": "Today", "up": 0, "down": 0, "net": 0},
+      {"label": "Yesterday", "up": 9, "down": 13, "net": -4},
+      {"label": "Last 7 days", "up": 19, "down": 18, "net": 1},
+      {"label": "Last 30 days", "up": 431, "down": 263, "net": 168},
+      {"label": "Fall run, since Aug 1", "up": 21906, "down": 3136, "net": 18770}
     ],
     "season": {
-      "up": 21904,
+      "up": 21906,
       "down": 3136,
-      "net": 18768,
+      "net": 18770,
       "days": 100
     },
     "daily": [
@@ -123,7 +123,7 @@
       ["2026-11-24", 2, 1],
       ["2026-11-26", 1, 2],
       ["2026-11-27", 3, 1],
-      ["2026-11-28", 7, 13]
+      ["2026-11-28", 9, 13]
     ]
   },
   "cre": {
@@ -133,16 +133,16 @@
     "window": "Measured migration in [Credit River, Ontario] from Jan 01, 2026 to Nov 28, 2026",
     "last_day": "2026-11-28",
     "summary": [
-      {"label": "Today", "up": 0, "down": 1, "net": -1},
-      {"label": "Yesterday", "up": 19, "down": 30, "net": -11},
-      {"label": "Last 7 days", "up": 33, "down": 86, "net": -53},
-      {"label": "Last 30 days", "up": 670, "down": 370, "net": 300},
-      {"label": "Fall run, since Aug 1", "up": 9685, "down": 2287, "net": 7398}
+      {"label": "Today", "up": 0, "down": 0, "net": 0},
+      {"label": "Yesterday", "up": 8, "down": 1, "net": 7},
+      {"label": "Last 7 days", "up": 34, "down": 81, "net": -47},
+      {"label": "Last 30 days", "up": 619, "down": 318, "net": 301},
+      {"label": "Fall run, since Aug 1", "up": 9693, "down": 2287, "net": 7406}
     ],
     "season": {
-      "up": 9685,
+      "up": 9693,
       "down": 2287,
-      "net": 7398,
+      "net": 7406,
       "days": 113
     },
     "daily": [
@@ -258,7 +258,7 @@
       ["2026-11-25", 0, 2],
       ["2026-11-26", 5, 15],
       ["2026-11-27", 19, 30],
-      ["2026-11-28", 0, 1]
+      ["2026-11-28", 8, 1]
     ]
   }
 }
