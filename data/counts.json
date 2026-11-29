@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T03:40:14Z",
-  "as_of": "2026-11-28",
+  "updated": "2026-11-29T18:42:30Z",
+  "as_of": "2026-11-29",
   "season_start": "2026-08-01",
   "source": "https://www.riverwatcherdaily.is",
   "note": "Raw RiverWatcher counter numbers: every species, net = up - down, not technician validated. Context only; the pool is scored on the official Chinook totals.",
@@ -8,20 +8,20 @@
     "counter_id": 133,
     "name": "Ganaraska River, Ontario",
     "url": "https://www.riverwatcherdaily.is/?I=133",
-    "window": "Measured migration in [Ganaraska River, Ontario] from Jan 01, 2026 to Nov 28, 2026",
-    "last_day": "2026-11-28",
+    "window": "Measured migration in [Ganaraska River, Ontario] from Jan 01, 2026 to Nov 29, 2026",
+    "last_day": "2026-11-29",
     "summary": [
-      {"label": "Today", "up": 0, "down": 0, "net": 0},
+      {"label": "Today", "up": 31, "down": 19, "net": 12},
       {"label": "Yesterday", "up": 9, "down": 13, "net": -4},
-      {"label": "Last 7 days", "up": 19, "down": 18, "net": 1},
-      {"label": "Last 30 days", "up": 431, "down": 263, "net": 168},
-      {"label": "Fall run, since Aug 1", "up": 21906, "down": 3136, "net": 18770}
+      {"label": "Last 7 days", "up": 50, "down": 37, "net": 13},
+      {"label": "Last 30 days", "up": 462, "down": 282, "net": 180},
+      {"label": "Fall run, since Aug 1", "up": 21937, "down": 3155, "net": 18782}
     ],
     "season": {
-      "up": 21906,
-      "down": 3136,
-      "net": 18770,
-      "days": 100
+      "up": 21937,
+      "down": 3155,
+      "net": 18782,
+      "days": 101
     },
     "daily": [
       ["2026-08-05", 25, 6],
@@ -123,27 +123,28 @@
       ["2026-11-24", 2, 1],
       ["2026-11-26", 1, 2],
       ["2026-11-27", 3, 1],
-      ["2026-11-28", 9, 13]
+      ["2026-11-28", 9, 13],
+      ["2026-11-29", 31, 19]
     ]
   },
   "cre": {
     "counter_id": 143,
     "name": "Credit River, Ontario",
     "url": "https://www.riverwatcherdaily.is/?I=143",
-    "window": "Measured migration in [Credit River, Ontario] from Jan 01, 2026 to Nov 28, 2026",
-    "last_day": "2026-11-28",
+    "window": "Measured migration in [Credit River, Ontario] from Jan 01, 2026 to Nov 29, 2026",
+    "last_day": "2026-11-29",
     "summary": [
-      {"label": "Today", "up": 0, "down": 0, "net": 0},
-      {"label": "Yesterday", "up": 8, "down": 1, "net": 7},
-      {"label": "Last 7 days", "up": 34, "down": 81, "net": -47},
-      {"label": "Last 30 days", "up": 619, "down": 318, "net": 301},
-      {"label": "Fall run, since Aug 1", "up": 9693, "down": 2287, "net": 7406}
+      {"label": "Today", "up": 6, "down": 3, "net": 3},
+      {"label": "Yesterday", "up": 8, "down": 2, "net": 6},
+      {"label": "Last 7 days", "up": 40, "down": 85, "net": -45},
+      {"label": "Last 30 days", "up": 625, "down": 322, "net": 303},
+      {"label": "Fall run, since Aug 1", "up": 9699, "down": 2291, "net": 7408}
     ],
     "season": {
-      "up": 9693,
-      "down": 2287,
-      "net": 7406,
-      "days": 113
+      "up": 9699,
+      "down": 2291,
+      "net": 7408,
+      "days": 114
     },
     "daily": [
       ["2026-08-01", 23, 22],
@@ -258,7 +259,8 @@
       ["2026-11-25", 0, 2],
       ["2026-11-26", 5, 15],
       ["2026-11-27", 19, 30],
-      ["2026-11-28", 8, 1]
+      ["2026-11-28", 8, 2],
+      ["2026-11-29", 6, 3]
     ]
   }
 }
